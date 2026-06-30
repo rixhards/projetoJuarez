@@ -301,7 +301,7 @@ O diagrama abaixo mostra o caminho completo de um comando, desde o Joystick do D
                                                    ▼
                                           ┌──────────────────┐
                                           │   Dashboard       │
-                                          │   (Vitória)       │
+                                          │   (Felipe)       │
                                           └──────────────────┘
 ```
 

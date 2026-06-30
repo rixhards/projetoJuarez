@@ -160,13 +160,13 @@ São **DUAS setas** (bidirecional):
 
 ---
 
-### Caixa 6 — Dashboard (Vitória)
+### Caixa 6 — Dashboard (Felipe)
 
 | Propriedade | Valor |
 |-------------|-------|
 | **Forma**   | Retângulo |
 | **Cor de fundo** | 🟡 Amarelo claro (`#ffec99`) |
-| **Texto**   | `Dashboard (Vitória)` |
+| **Texto**   | `Dashboard (Felipe)` |
 | **Subtexto**| `Exibe estado em tempo real` |
 
 ---
@@ -184,7 +184,7 @@ Organize da seguinte forma no canvas:
                                                         │
                                                         ▼
                                                   [Dashboard]
-                                                   (Vitória)
+                                                   (Felipe)
 ```
 
 ---

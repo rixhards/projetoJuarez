@@ -136,12 +136,12 @@ async def processar_mensagem_comando(body: bytes) -> None:
     # Joystick manda direção → garra traduz para Aberta/Fechada
     direcao = payload.get("comando") or payload.get("status")
     
-    if direcao in ("ABRINDO", "Direita", "Cima", "open"):
+    if direcao in ("RIGHT", "UP", "Direita", "Cima", "open"):
         comando = "Aberta"
-    elif direcao in ("FECHANDO", "Esquerda", "Baixo", "closed"):
+    elif direcao in ("LEFT", "DOWN", "Esquerda", "Baixo", "closed"):
         comando = "Fechada"
     else:
-        log.warning("Comando desconhecido: %s", payload)
+        log.warning("Joystick parado: %s", payload)
         return
 
     log.info("Joystick: %s → Garra: %s", direcao, comando)

@@ -1,0 +1,4 @@
+aiohttp>=3.9
+aio-pika>=9.4
+redis>=5.0
+python-dotenv>=1.0
